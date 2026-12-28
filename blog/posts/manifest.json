@@ -1,5 +1,15 @@
 [
     {
+        "slug": "settlement-checks-trickle-in",
+        "title": "Settlement Checks Trickle In…",
+        "date": "2026-12-03",
+        "author": "Mark Fiore",
+        "excerpt": "Anthropic settlement checks from the Bartz v. Anthropic case are hitting authors’ mailboxes, and there are still hard feelings. Wouldn’t it be easier to ask for consent first?",
+        "featured": true,
+        "image": "posts/images/anthropic_settlement.png",
+        "shareFocus": "center"
+    },
+    {
         "slug": "yup-its-theft-say-ai-companies",
         "title": "Yup, It’s Theft, Say AI Companies",
         "date": "2026-10-06",
